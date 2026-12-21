@@ -1,0 +1,9 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2081" },
+  "id": "puppy.pause-quests",
+  "name": "Pause Quests",
+  "version": "v1.0.0",
+  "developer": "puppy",
+  "description": "Shows level attempts and your quests on the pause menu."
+}
